@@ -30,7 +30,7 @@
 
 ![](https://1.bp.blogspot.com/-xQ6z1YFzMFw/YCIqp_P9u4I/AAAAAAAAAww/jutx4awtB2YZklR-fwy4QJl79C-6IoscQCLcBGAsYHQ/s320/Screenshot_2.png)
 
-9.Selanjutnya jika tertarik pada sesuatu maka bisa ditulis pada kolom ini, jika sudah klil "selesaikan penyiapan"
+9.Selanjutnya jika tertarik pada sesuatu maka bisa ditulis pada kolom ini, jika sudah klik "selesaikan penyiapan"
 
 ![](https://1.bp.blogspot.com/-0l9no7mqCcg/YCIqqPHnAUI/AAAAAAAAAw0/b5fKapcscJo5h-EqFeNuu7V4WJByj9YtwCLcBGAsYHQ/s320/Screenshot_3.png)
 
@@ -59,3 +59,5 @@
 ![](https://1.bp.blogspot.com/-4Nj1FBIoxgg/YCIrj_viWYI/AAAAAAAAAxY/-Pl4FPftd2krg1jJq6lnhxKjoFNQpOa-wCLcBGAsYHQ/s320/Screenshot_7.png)
 
 16.Akun github selesai dibuat
+
+![](https://lh3.googleusercontent.com/-bs0rivCPIA8/YCI3cfGgMEI/AAAAAAAAAyU/ig21l_9wJLoB5Mr4dqQlyiP7UkigcYqqQCLcBGAsYHQ/image.png)
