@@ -6,15 +6,15 @@
 
 ![](https://1.bp.blogspot.com/-WbOCk7P8NQk/YCIpdD8CVeI/AAAAAAAAAwQ/UvwjWvXdjWQV4qCpPBN6USwh7Ucka_1FwCLcBGAsYHQ/s320/2.png)
 
-3.Setelah itu klik "verify"
+3.Setelah itu klik "verifikasi"
 
 ![](https://1.bp.blogspot.com/-ZHb37zke2Pg/YCIxLAG7urI/AAAAAAAAAyI/yLjBdVqVamcSJk2q7oBMsXtsW1vJr1ZQACLcBGAsYHQ/s320/Screenshot_14.png),
 
-4.Selanjutnya pilih gambar yang diperintahkan untuk verify
+4.Selanjutnya pilih gambar yang diperintahkan untuk verifikasi
 
 ![](https://1.bp.blogspot.com/-T9iOorsit4I/YCIqWYoGAmI/AAAAAAAAAwc/gIiUqOObopkvkueQfE7CuEempa9HqIQdwCLcBGAsYHQ/s320/Screenshot_9.png)
 
-5.Jika sudah di tahap verify lalu klik "join a free plan"
+5.Jika sudah di tahap verifikasi lalu klik "join a free plan"
 
 ![](https://1.bp.blogspot.com/-ZNBMN2zZfG8/YCIq0ClDkoI/AAAAAAAAAw4/pKLEKa3NuagDdv6r7EgbyS2azDKj7MduQCLcBGAsYHQ/s320/Screenshot_10.png)
 
@@ -34,11 +34,11 @@
 
 ![](https://1.bp.blogspot.com/-0l9no7mqCcg/YCIqqPHnAUI/AAAAAAAAAw0/b5fKapcscJo5h-EqFeNuu7V4WJByj9YtwCLcBGAsYHQ/s320/Screenshot_3.png)
 
-10.Selanjutnya verifiy email
+10.Selanjutnya verifikasi email
 
 ![](https://1.bp.blogspot.com/-B6S-iNnMr7s/YCIsKqS204I/AAAAAAAAAx8/YAhJCDM0N6kns7klT1PP41nwLC5wSplTgCLcBGAsYHQ/s320/Screenshot_4.png)
 
-11.Setelah verify email, cek email jika ada pesan baru berupa perintah untuk verify klik pesan tersebut
+11.Setelah verifikasi email, cek email jika ada pesan baru berupa perintah untuk verify klik pesan tersebut
 
 ![](https://1.bp.blogspot.com/-sKL59jJ2bS8/YCIrYmgHhQI/AAAAAAAAAxQ/L7mgRhET-F0S3DwIjiZ167Kq5yPNWPsnACLcBGAsYHQ/s320/Screenshot_11.png)
 
