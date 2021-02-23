@@ -2,7 +2,7 @@
 
 2.Kemudian masukan perintah : **apt-get install apache2** untuk menginstall paket apache-nya tunggu intalasi sampai selesai
 
-![](https://1.bp.blogspot.com/-tTyuS-vftI0/YDRx_qLKpXI/AAAAAAAAA0U/utvGfPLSXVkkgNRphfjCxWY2w2xWtK9jQCLcBGAsYHQ/s320/Screenshot_2.png)
+![](https://user-images.githubusercontent.com/78775747/108803277-e4f56e00-75cc-11eb-9aa0-d693574089b7.png)
 
 3.Jika sudah selesai masukan perintah **systemctl status apache2** untuk mengecek apakah apache sudah bisa atau tidak untuk melakukan koneksi
 
