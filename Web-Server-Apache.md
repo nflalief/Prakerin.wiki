@@ -6,31 +6,31 @@
 
 3.Jika sudah selesai masukan perintah **systemctl status apache2** untuk mengecek apakah apache sudah bisa atau tidak untuk melakukan koneksi
 
-![](https://1.bp.blogspot.com/-fBmne-4KkqY/YDRyOY3Hw0I/AAAAAAAAA0c/s8pT8fRD59QRGL9w-R9rqUzoyDDJHDp-wCLcBGAsYHQ/s320/Screenshot_4.png)
+![](https://user-images.githubusercontent.com/78775747/108829315-98c12280-75fa-11eb-9925-5fd83870e383.png)
 
 4.Selanjutnya buka browser lalu ketik alamat IP Server kalian untuk mengecek server untuk memastikan berfungsi dengan benar
 
-![](https://1.bp.blogspot.com/-6mxOmqX-5lM/YDRx_lPBoBI/AAAAAAAAA0Q/4bYpFMXKqRsTo5aDF_DAq7Cef9OZkx9hQCLcBGAsYHQ/s320/Screenshot_3.png) 
+![](https://user-images.githubusercontent.com/78775747/108829422-bf7f5900-75fa-11eb-9955-b46710f7d8b5.png)
 
 5.Lalu masukan perintah **cd /var/www/** kemudian ls-lah untuk melihat file yang ada dalam folder tersebut
 
-![](https://1.bp.blogspot.com/-xY28eRf0HNc/YDR3u_0QsTI/AAAAAAAAA1I/hyIJkTkdfjACHUzVuS4x7_Jpv5mLeFdmgCLcBGAsYHQ/s320/Screenshot_29.png)
+![](https://user-images.githubusercontent.com/78775747/108829625-fa818c80-75fa-11eb-8fb8-35413dab369e.png)
 
 6.Selanjutnya buat folder dengan perintah **mkdir -p (namafile)**
 
-![](https://1.bp.blogspot.com/-WgU0yfrJCLE/YDRyOPLxNII/AAAAAAAAA0g/vC7W4eRTHVcxBV00eou9bRN03wKdui2IQCLcBGAsYHQ/s320/Screenshot_6.png)
+![](https://user-images.githubusercontent.com/78775747/108829698-1422d400-75fb-11eb-9550-38546ea0818b.png)
 
 7.Selanjutnya masukan perintah **chmod -R 755 (namafile)** untuk mengubah permission pada suatu file
 
-![](https://1.bp.blogspot.com/-NWmH5AN6Jmc/YDRyPLUJGRI/AAAAAAAAA0k/nl4Om6D3cm0ykYhP8SVkz05O-yGE5qvzgCLcBGAsYHQ/s320/Screenshot_7.png) 
+![](https://user-images.githubusercontent.com/78775747/108829795-33216600-75fb-11eb-9654-bf1d54db01f4.png)
 
 8.Kemudian masuk kedalam folder yang sudah dibuat dengan perintah **cd (namafile)** kemudian ketik **touch filetest.txt** untuk masuk kedalam firektori tersebut
 
-![](https://1.bp.blogspot.com/-KsIJrKTPDZ4/YDRyPhePYcI/AAAAAAAAA0s/qJekUhqkOFgEMep-GLBmY1PDmyU_B1ekgCLcBGAsYHQ/s320/Screenshot_8.png)
+![](https://user-images.githubusercontent.com/78775747/108829933-5d732380-75fb-11eb-962e-9c708366329f.png)
 
 Setelah masuk kedalam direktori tersebut masukan nama nama file dan server seperti dibawah ini
 
-![](https://1.bp.blogspot.com/-bD6gmNMF5vs/YDR8Zv6CRTI/AAAAAAAAA1o/Vxp6xLlAqM0ZjYq1zgMKEytpWKfvxpzSgCLcBGAsYHQ/s320/Screenshot_18.png)
+![](https://user-images.githubusercontent.com/78775747/108830072-872c4a80-75fb-11eb-892c-e8b8a2da4d12.png)
 
 9.Selanjutnya masuk kedalam folder apache dengan perintah 
 > cd /etc/apache2
@@ -39,25 +39,25 @@ Setelah masuk kedalam direktori tersebut masukan nama nama file dan server seper
 
 kemudian masukan perintah **ls -lah** untuk mengecek kesuluruhan folder tersebut
 
-![](https://1.bp.blogspot.com/-xA_FYR2xStU/YDR8OZBJdnI/AAAAAAAAA1g/Bw5eG_n_kC4_qNEJ_rtqe1NRvE8vCJrNgCLcBGAsYHQ/s320/Screenshot_9.png)
+![](https://user-images.githubusercontent.com/78775747/108830188-a88d3680-75fb-11eb-87f7-b55d4a6d9368.png)
 
 10.kemudaian masukan perintah perintah "cp.."
 >  cp 000-default.conf (namafile).conf
 
 untuk mencopy file yang sudah dibuat sebelumnya
 
-![](https://1.bp.blogspot.com/-zcvhBM6jQxQ/YDSA9MFAYNI/AAAAAAAAA2I/lvzDd8wD_8s5cnVVPZ7HcIGdt_8D9UnvACLcBGAsYHQ/s320/Screenshot_30.png)
+![](https://user-images.githubusercontent.com/78775747/108830285-c2c71480-75fb-11eb-9a19-9b876773a4ef.png)
 
 11.Lalu masukan perintah **nano (namfile).conf**
 
 tambahkan nama file disamping html
 
-![](https://1.bp.blogspot.com/-n9T2SN1ji9Y/YDR8NidrOtI/AAAAAAAAA1U/AFbfXpf_F2wiMGGmL2bbWui2SZG8BbG8wCLcBGAsYHQ/s320/Screenshot_11.png)
+![](https://user-images.githubusercontent.com/78775747/108830374-dd998900-75fb-11eb-9b8f-5d2f7ec77fc7.png)
 
 12.setelah itu reload dengan memasukan perintah 
 > systemctl reload apache2
 
-![](https://1.bp.blogspot.com/-Sc0ylwVMlmc/YDSCmrRkWpI/AAAAAAAAA2c/H0p0SNQB1e4DOp-vpeYX8GFnlWb4dOvGgCLcBGAsYHQ/s320/Screenshot_12.png)
+![](https://user-images.githubusercontent.com/78775747/108830445-f609a380-75fb-11eb-9f3e-07c3a3d642b7.png)
 
 13.kemudian masukan perintah direktori www dengan perintah lalu pindahkan file kedalam folder html 
 > cd /var/www/
@@ -66,27 +66,27 @@ tambahkan nama file disamping html
 
 > ls -lah
 
-![](https://1.bp.blogspot.com/-o2Y3zz7-7kQ/YDSCm837zaI/AAAAAAAAA2g/2dQ5Em6VRTIrcr3TEU-OenwZhw9g7o8QwCLcBGAsYHQ/s320/Screenshot_13.png)
+![](https://user-images.githubusercontent.com/78775747/108830506-0a4da080-75fc-11eb-821e-d9ece31b49b2.png)
 
 14.Selanjutnya masuk kedalam folder html dengan perintah 
 > cd html
 
-lalu ketilihat isi yang ada pada folder tersebut
+lalu untuk melihat isi yang ada pada folder tersebut
 
 > ls -lah
 
-![](https://1.bp.blogspot.com/-kGpvHiP1bQ0/YDSCmrA3VXI/AAAAAAAAA2Y/-eFQbcnO1CEDN-D61frtiaD_1_FbdsKiQCLcBGAsYHQ/s320/Screenshot_14.png)
+![](https://user-images.githubusercontent.com/78775747/108830622-31a46d80-75fc-11eb-803a-46fa3e8afe3a.png)
 
 15.Selanjutnya reload kembali dengan perintah 
 > systemctl reload apache2
 
-![](https://1.bp.blogspot.com/-OuLi3cAmICc/YDSCnXuxPrI/AAAAAAAAA2k/IdA4vlgkWeIQz8dsra_VfHjAwghVXp3CQCLcBGAsYHQ/s320/Screenshot_15.png)
+![](https://user-images.githubusercontent.com/78775747/108831228-67e1ed00-75fc-11eb-8787-8b661a8fa418.png)
 
 16.Selanjutnya buka browser ketik IP yang sebelumnya dibuat untuk menegcek sistem berhasil dengan benar
 > IP/namafile/
 
 lalu klik filetest.txt
 
-![](https://1.bp.blogspot.com/-9urXZ2GQeJM/YDSGL5zHllI/AAAAAAAAA24/b_snEW4C9g0mrqUJbHit916OE2PZg4G-gCLcBGAsYHQ/s320/Screenshot_16.png)
+![](https://user-images.githubusercontent.com/78775747/108831288-7d571700-75fc-11eb-801b-815277613463.png)
 
-![](https://1.bp.blogspot.com/-5_tQww4XRfA/YDR8Nq0XqCI/AAAAAAAAA1Y/aY6RzGy-LRcB4tamD7ZyRxEcwRSiShCJgCLcBGAsYHQ/s320/Screenshot_21.png)
+![](https://user-images.githubusercontent.com/78775747/108831300-81833480-75fc-11eb-98ba-285ac841ba95.png)
